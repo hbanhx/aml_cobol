@@ -70,14 +70,14 @@ pause
 - kør filen: 
 ```
 ./aml.exe
-./statistik.exe
+
 ```
 
 ## Output 
 
 - Fil: **SanktionsRapport.txt**
 
-### Eksempel kontoudskrift: 
+### Eksempel SanktionsRapport: 
 
 ```
 Customer-ID     Customer Name         Sanction ID               Match Name       Match Alias    Match Birthdate  Match Country    Match Total Pct  Alias No.        Lev. dist. Name  Sanction Name         Sanc. alias           Lev. dist. Alias
