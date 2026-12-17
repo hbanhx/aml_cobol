@@ -1,7 +1,7 @@
 
 Fraud detection og AML-håndtering:
 
-- Inputfiler KundeOplysninger.txt og SanctionList.txt.
+- Input filer KundeOplysninger.txt og SanctionList.txt.
 - Match kunder med sanktionspersoner på navn, aliaser, fødselsdato og land.
 - Beregn match-procent med Levenshtein Distance og generer en rapport
 
@@ -9,6 +9,11 @@ Fraud detection og AML-håndtering:
 TODO:
 - README
 - Review kode
+- https://www.geeksforgeeks.org/dsa/introduction-to-levenshtein-distance/
+
+
+### Levenshtein distance using Iterative with the full matrix approach
+The iterative technique with a full matrix uses a 2D matrix to hold the intermediate results of the Levenshtein distance calculation. It begins with empty strings and iteratively fills the matrix row by row. It computes the minimum cost of insertions, deletions, and replacements based on the characters of both strings. 
 
 
 ## Getting Started
