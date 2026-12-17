@@ -327,7 +327,7 @@
               TO WS-WRITE-LINE(182:20)
            MOVE "Sanc. alias" 
               TO WS-WRITE-LINE(204:20)
-           MOVE "Lev. dist. Alias" TO WS-WRITE-LINE(226:15)
+           MOVE "Lev. dist. Alias" TO WS-WRITE-LINE(226:25)
            MOVE SPACES TO OUTPUT-REC
            MOVE WS-WRITE-LINE TO OUTPUT-REC
            WRITE OUTPUT-REC
@@ -366,7 +366,7 @@
               MOVE SANCTION-ALIAS OF WS-CURRENT-SANCTION
                  (WS-BEST-ALIAS-IX) TO WS-WRITE-LINE(204:20)
               MOVE WS-BEST-ALIAS-DISTANCE
-                 TO WS-WRITE-LINE(226:15)
+                 TO WS-WRITE-LINE(226:25)
            END-IF
 
            MOVE SPACES TO OUTPUT-REC

@@ -1,4 +1,4 @@
-Customer-ID     Customer Name         Sanction ID               Match Name       Match Alias    Match Birthdate  Match Country    Match Total Pct  Alias No.        Lev. dist. Name  Sanction Name         Sanc. alias           Lev. dist. Alia
+Customer-ID     Customer Name         Sanction ID               Match Name       Match Alias    Match Birthdate  Match Country    Match Total Pct  Alias No.        Lev. dist. Name  Sanction Name         Sanc. alias           Lev. dist. Alias
 110774-6042     Emily Harris          S022                      100.0             16.6            0.0            100.0             52.2            3                00               Emily Harris          Mickey                10
 160951-2552     Emily Harris          S194                      100.0             25.0            0.0            100.0             55.0            1                00               Emily Harris          Mikael                09
 231184-4520     Jacob Hall            S004                      100.0             20.0            0.0            100.0             53.3            1                00               Jacob Hall            John S.               08
